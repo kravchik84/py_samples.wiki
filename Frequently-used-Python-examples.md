@@ -7,7 +7,7 @@
 - Dataframes are compared to the same column (i.e. id)
 - Comparison is made on the same column name
 
-`
+```
 import pandas as pd
 
 def compare_dataframes(df1, df2, join_columns):
@@ -44,9 +44,9 @@ def compare_dataframes(df1, df2, join_columns):
     
     return report_df
 
-Example usage
+# Example usage
 
-Create example dataframes
+# Create example dataframes
 df1 = pd.DataFrame({'id': [1, 2, 3, 4],
                     'name': ['John', 'Alice', 'Bob', 'Eve'],
                     'age': [25, 30, 40, 35]})
@@ -55,18 +55,25 @@ df2 = pd.DataFrame({'id': [1, 2, 3, 5],
                     'name': ['John', 'Alice', 'Bob', 'Mike'],
                     'age': [25, 30, 42, 45]})
 
-#Compare the dataframes on 'id' as join column
+# Compare the dataframes on 'id' as join column
 comparison_report = compare_dataframes(df1, df2, ['id'])
 
-#Print the comparison report
+# Print the comparison report
 print(comparison_report)
-`
 
+# Output:
 ```
-
-Output:
 ```
    Row           name      age
 0    2     Bob - Bob    40 - 42
 1    3  Eve - Mike    35 - 45
 ```
+```
+
+
+```
+
+
+
+
+
